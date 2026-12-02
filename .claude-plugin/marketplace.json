@@ -1,0 +1,11 @@
+{
+  "name": "claude-mods",
+  "owner": { "name": "dev-vinicius-andrade" },
+  "plugins": [
+    {
+      "name": "bg-output",
+      "source": "./bg-output",
+      "description": "Pane that tails the live output of background shell commands."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "bg-output",
+  "version": "0.1.0",
+  "description": "Pane that tails the live output of background shell commands (Bash / PowerShell run_in_background).",
+  "types": "./types/index.d.ts"
+}
