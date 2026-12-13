@@ -6,6 +6,11 @@
       "name": "bg-output",
       "source": "./bg-output",
       "description": "Pane that tails the live output of background shell commands."
+    },
+    {
+      "name": "command-deck",
+      "source": "./command-deck",
+      "description": "Pane beside the chat: a fixed needs-attention section plus search across your sidebar sections, with per-section create, move, and env/folder defaults."
     }
   ]
 }

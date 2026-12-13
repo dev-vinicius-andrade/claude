@@ -1,0 +1,6 @@
+{
+  "name": "command-deck",
+  "version": "0.1.0",
+  "description": "Pane beside the chat: a fixed \"needs attention\" section plus search across your sidebar sections and sessions.",
+  "types": "./types/index.d.ts"
+}
